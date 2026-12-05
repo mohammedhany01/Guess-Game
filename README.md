@@ -1,8 +1,11 @@
 # Guess Game
 
-A number guessing game built with HTML, CSS and vanilla JavaScript. No libraries, no build step.
+![Guess-Game live site](https://github.com/user-attachments/assets/9452c6c8-c5b5-4a27-9301-6220ab9b1140)
 
 **Live demo:** https://guess-game-sooty.vercel.app
+
+A number guessing game built with HTML, CSS and vanilla JavaScript. No libraries, no build step.
+
 
 ## How to play
 
